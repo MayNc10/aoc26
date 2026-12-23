@@ -1,0 +1,10 @@
+name = "aoc26"
+version = "0.1.0"
+defaultTargets = ["aoc26"]
+
+[[lean_lib]]
+name = "Aoc26"
+
+[[lean_exe]]
+name = "aoc26"
+root = "Main"
