@@ -1,3 +1,3 @@
 import Aoc26
 
-def main : IO Unit := day2
+def main : IO Unit := day1

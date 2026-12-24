@@ -2,6 +2,10 @@ name = "aoc26"
 version = "0.1.0"
 defaultTargets = ["aoc26"]
 
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
 [[lean_lib]]
 name = "Aoc26"
 
